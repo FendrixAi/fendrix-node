@@ -1,0 +1,28 @@
+{
+  "name": "fendrix",
+  "version": "0.1.0",
+  "description": "⚔️ Fendrix — AI Security Infrastructure. Prompt injection detection for AI applications.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "scripts": {
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "ai", "security", "prompt-injection", "llm", "ai-agent",
+    "jailbreak", "prompt-shield", "ai-safety", "fendrix"
+  ],
+  "author": "Fendrix <hello@fendrix.ai>",
+  "license": "MIT",
+  "homepage": "https://github.com/fendrixai/fendrix-node",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fendrixai/fendrix-node"
+  },
+  "bugs": {
+    "url": "https://github.com/fendrixai/fendrix-node/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
